@@ -1,0 +1,5 @@
+# Yapay zekasız kullanım için hiçbir paket gerekmez.
+
+# İsteğe bağlı: yapay zeka (Gemini) desteği için
+# (program gerekince otomatik kurmayı da teklif eder)
+google-genai
