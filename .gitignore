@@ -1,0 +1,6 @@
+ayarlar.json
+gmail_geri_al_kaydi.json
+__pycache__/
+*.pyc
+.venv/
+venv/
