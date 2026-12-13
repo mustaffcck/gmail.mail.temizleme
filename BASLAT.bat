@@ -1,5 +1,4 @@
 @echo off
-rem Gmail Temizleyici - cift tiklayinca menuyu acar
 chcp 65001 >nul
 cd /d "%~dp0"
 title Gmail Temizleyici
